@@ -1,0 +1,8 @@
+{
+  "appId": "com.kgor7962.instaapp",
+  "appName": "KG Insta",
+  "server": {
+    "url": "https://aapki-php-site.com",
+    "cleartext": false
+  }
+}
