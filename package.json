@@ -1,0 +1,12 @@
+{
+  "name": "kg-php-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo ok"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  }
+}
